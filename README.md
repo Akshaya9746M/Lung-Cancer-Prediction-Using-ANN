@@ -2,7 +2,7 @@
 # Lung Cancer Prediction Using Artificial Neural Network (ANN)
 
 ## Project Overview
-This project uses an Artificial Neural Network (ANN) to predict lung cancer using machine learning. It demonstrates data preprocessing, model building, training, evaluation, and prediction.
+This project Binary classification  model using an Artificial Neural Network (ANN) to predict lung cancer using machine learning. It demonstrates data preprocessing, model building, training, evaluation, and prediction.
 
 **Note:** This project is for educational purposes only and is not intended for medical diagnosis.
 
@@ -89,3 +89,7 @@ Lung-Cancer-Prediction/
 
 ## Author
 Akshaya
+
+## conclusion
+
+Developed a Binary Classification model using an Artificial Neural Network (ANN) to predict lung cancer outcomes. Used Python, TensorFlow, and Scikit-learn for data preprocessing, feature scaling, model training, and evaluation, achieving 94.44% test accuracy.
